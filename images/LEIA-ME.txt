@@ -1,0 +1,17 @@
+Esta pasta foi criada para você salvar os seus prints/imagens de evidências de teste.
+
+Para que os prints apareçam automaticamente no arquivo "DOCUMENTACAO_TESTES.md", salve-os nesta pasta com os seguintes nomes de arquivo exatos:
+
+1. print_server_start.png   -> Servidor Backend inicializado (node server.js)
+2. print_vitest.png         -> Execução da suíte de testes (npm test)
+3. print_chat_comum.png     -> Conversa comum no chat (CT-001)
+4. print_tool_time.png      -> Pergunta sobre horas com acionamento da tool (CT-002)
+5. print_tool_calc.png      -> Conta matemática com acionamento da tool (CT-003)
+6. print_erro.png           -> Tratamento de erro com backend offline (CT-005)
+7. print_loading.png        -> Estado visual "⏳ Pensando..." (CT-006)
+8. print_mobile.png         -> Chat responsivo na largura de celular (CT-007)
+9. print_network.png        -> Detalhes da chamada /chat na aba Network (CT-008)
+10. print_memoria_sessao.png-> Conversa mantendo contexto/nome da sessão (CT-009)
+11. print_e2e.png           -> Fluxo ponta a ponta completo de diálogo (CT-011)
+
+Dica: Salve em formato .png ou .jpg (se for .jpg, altere a extensão no documento .md correspondente).
